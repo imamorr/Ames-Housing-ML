@@ -32,9 +32,10 @@ Python, pandas, matplotlib, seaborn, scipy, numpy, jupyter notebook, scikit-lear
 Обучение моделей и подбор гиперпараметров проводился через cross_validate или GridSearchCV. За метрики оценок взяты MAE и R-squared.
 Сведу результаты тестов в одну таблицу:
 
-| Model | Alpha | l1_ratio | Val_mae | Val_r-squared |
-|:---|:---:|:---:|:---:|:---:|
-| Linear | - | - | 16662.18 | 0.833 |
-| Ridge | 20.691381 | - | 16288.47 | 0.851 |
-| Lasso | 45.487779 | - | 15409.66 | 0.859 |
-| ElasticNet | 46.415888 | 1.0 | 15410.33 | 0.859 |
+| Model | Hyperparameters | Val_MAE | Val_R2 |
+|:---|:---:|:---:|:---:|
+| Linear | - | 16662.18 | 0.833 |
+| Ridge | alpha=20.691381 | 16288.47 | 0.851 |
+| Lasso | alpha=45.487779 | 15409.66 | 0.859 |
+| ElasticNet | alpha=46.415888 <br> l1_ratio=1.0 | 15410.33 | 0.859 |
+| RandomForest | n_estimators=500<br>min_samples_leaf=1<br>max_features=0.3<br>max_depth=16 | 15405.68 | - |
