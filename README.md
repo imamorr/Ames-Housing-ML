@@ -33,7 +33,7 @@ Python, pandas, matplotlib, seaborn, scipy, numpy, jupyter notebook, scikit-lear
 Сведу результаты тестов в одну таблицу:
 
 | Model | Hyperparameters | Val_MAE | Val_R2 | Std |
-|:---|:---:|:---:|:---:|
+|:---|:---:|:---:|:---:|:---:|
 | Linear | - | 16661.95 | 0.833 | 635.31 |
 | Ridge | alpha=20.691381 | 16285.88 | 0.851 | 1244.89 |
 | Lasso | alpha=45.487779 | 15409.66 | 0.859 | 994.59 |
