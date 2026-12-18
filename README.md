@@ -32,10 +32,11 @@ Python, pandas, matplotlib, seaborn, scipy, numpy, jupyter notebook, scikit-lear
 Обучение моделей и подбор гиперпараметров проводился через cross_validate или GridSearchCV. За метрики оценок взяты MAE и R-squared.
 Сведу результаты тестов в одну таблицу:
 
-| Model | Hyperparameters | Val_MAE | Val_R2 |
+| Model | Hyperparameters | Val_MAE | Val_R2 | Std |
 |:---|:---:|:---:|:---:|
-| Linear | - | 16662.18 | 0.833 |
-| Ridge | alpha=20.691381 | 16288.47 | 0.851 |
-| Lasso | alpha=45.487779 | 15409.66 | 0.859 |
-| ElasticNet | alpha=46.415888 <br> l1_ratio=1.0 | 15410.33 | 0.859 |
-| RandomForest | n_estimators=500<br>min_samples_leaf=1<br>max_features=0.3<br>max_depth=16 | 15405.68 | - |
+| Linear | - | 16661.95 | 0.833 | 635.31 |
+| Ridge | alpha=20.691381 | 16285.88 | 0.851 | 1244.89 |
+| Lasso | alpha=45.487779 | 15409.66 | 0.859 | 994.59 |
+| ElasticNet | alpha=46.415888<br>l1_ratio=1.0 | 15410.33 | 0.859 | 997.97 |
+| RandomForest | n_estimators=500<br>min_samples_leaf=1<br>max_features=0.3<br>max_depth=16 | 15405.68 | 0.885 | 1213.04 |
+| HistGradientBoosting | l2_regularization=0<br>learning_rate=0.0677<br>max_leaf_nodes=24<br>min_samples_leaf=13 | 14570.66 | 0.901 | 561.86 |
