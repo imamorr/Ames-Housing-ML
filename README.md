@@ -29,14 +29,15 @@ Python, pandas, matplotlib, seaborn, scipy, numpy, jupyter notebook, scikit-lear
 В категориальных признаках есть пропуски как отсутствие объекта и как отсутствие записи. Заменены на категорию 'Missing'. Разделение на 'None' и 'Missing' показало худшие результаты.
 
 ## Обучение моделей
-Обучение моделей и подбор гиперпараметров проводился через cross_validate или GridSearchCV. За метрики оценок взяты MAE и R-squared.
+Обучение моделей и подбор гиперпараметров проводился через cross_validate или GridSearchCV. За метрики оценок взяты MAE, R-squared, Std(ddof=0).
 Сведу результаты тестов в одну таблицу:
 
 | Model | Hyperparameters | Val_MAE | Val_R2 | Std |
 |:---|:---:|:---:|:---:|:---:|
-| Linear | - | 16661.95 | 0.833 | 635.31 |
-| Ridge | alpha=20.691381 | 16285.88 | 0.851 | 1244.89 |
-| Lasso | alpha=45.487779 | 15409.66 | 0.859 | 994.59 |
-| ElasticNet | alpha=46.415888<br>l1_ratio=1.0 | 15410.33 | 0.859 | 997.97 |
-| RandomForest | n_estimators=500<br>min_samples_leaf=1<br>max_features=0.3<br>max_depth=16 | 15405.68 | 0.885 | 1213.04 |
-| HistGradientBoosting | l2_regularization=0<br>learning_rate=0.0677<br>max_leaf_nodes=24<br>min_samples_leaf=13 | 14570.66 | 0.901 | 561.86 |
+| Linear | - | 16657.76 | 0.833 | 624.05 |
+| Ridge | alpha=20.69138 | 16270.72 | 0.851 | 1250.59 |
+| Lasso | alpha=45.48777 | 15403.40 | 0.859 | 998.16 |
+| ElasticNet | alpha=46.41588<br>l1_ratio=1.0 | 15404.30 | 0.859 | 1001.25 |
+| RandomForest | n_estimators=500<br>min_samples_leaf=1<br>max_features=0.2<br>max_depth=16 | 15424.88 | 0.885 | 1194.32 |
+| HistGradientBoosting | l2_regularization=0<br>learning_rate=0.06774<br>max_leaf_nodes=24<br>min_samples_leaf=13 | 14526.18 | 0.900 | 718.66 |
+| XGBRegressor | learning_rate=0.03573<br>max_leaves=15<br>min_child_weight=10<br>reg_lambda=0.00799<br>reg_alpha=0.12909<br>colsample_bytree=0.52936<br>subsample=0.9105 | 14049.99 | 0.905 | 761.40 |
